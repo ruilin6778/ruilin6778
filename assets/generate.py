@@ -87,8 +87,10 @@ def typing_svg(lines, animate: bool = True) -> str:
     total = t
 
     parts = []
-    for text, start, type_dur in plan:
+    for idx, (text, start, type_dur) in enumerate(plan):
         out_at = start + type_dur + hold
+        # Static fallback: only the first line is visible if SMIL never runs.
+        idle = "1" if idx == 0 else "0"
         spans = []
         for j, ch in enumerate(text):
             if not animate:
@@ -101,7 +103,7 @@ def typing_svg(lines, animate: bool = True) -> str:
                           out_at / total, (out_at + fout) / total, 1.0)
             )
             spans.append(
-                '<tspan opacity="0"><animate attributeName="opacity" '
+                f'<tspan opacity="{idle}"><animate attributeName="opacity" '
                 f'values="0;0;1;1;0;0" keyTimes="{kts}" '
                 f'dur="{total:.2f}s" repeatCount="indefinite"/>'
                 f"{escape(ch)}</tspan>"
