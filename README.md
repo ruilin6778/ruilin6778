@@ -1,10 +1,10 @@
 <div align="center">
-  <img width="100%" alt="Ruilin" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:4C1D95,100:0F172A&height=220&section=header&text=Ruilin&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Rust%20%C2%B7%20TypeScript%20%C2%B7%20Python&descAlignY=62&descSize=18&animation=fadeIn">
+  <img width="100%" alt="Ruilin — Rust · TypeScript · Python" src="assets/header-en.svg">
 </div>
 
 <div align="center">
   <a href="https://github.com/ruilin6778">
-    <img alt="Rust, TypeScript, Python — building web apps and my own tools" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=4C6EF5&center=true&vCenter=true&width=700&lines=Building+web+apps+with+Rust%2C+TypeScript+and+Python;Writing+my+own+tools;Fast%2C+small%2C+readable">
+    <img alt="Building web apps with Rust, TypeScript and Python" src="assets/typing-en.svg">
   </a>
 </div>
 
@@ -68,8 +68,4 @@ The software I aim for is fast, small enough to read end to end, and pleasant to
 
 ---
 
-<p align="center">
-  <sub>Thanks for stopping by.</sub>
-</p>
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4C1D95,100:1E3A8A&height=120&section=footer">
+<img width="100%" alt="thanks for stopping by" src="assets/footer-en.svg">

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="thanks for stopping by">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="0.5" stop-color="#4C1D95"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,44 C160,14 320,74 480,58 C660,40 820,8 1000,34 C1080,46 1140,58 1200,50 L1200,150 L0,150 Z" fill="url(#fbg)"/>
+  <path d="M0,44 C160,14 320,74 480,58 C660,40 820,8 1000,34 C1080,46 1140,58 1200,50" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+  <text x="600" y="114" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Noto Sans Mono CJK SC','Sarasa Mono SC','Cascadia Mono',Consolas,'Noto Sans CJK SC',monospace" font-size="15" letter-spacing="4" fill="#E2E8F0" fill-opacity="0.72">thanks for stopping by</text>
+</svg>

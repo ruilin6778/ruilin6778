@@ -1,10 +1,10 @@
 <div align="center">
-  <img width="100%" alt="Ruilin" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:4C1D95,100:0F172A&height=220&section=header&text=Ruilin&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Rust%20%C2%B7%20TypeScript%20%C2%B7%20Python&descAlignY=62&descSize=18&animation=fadeIn">
+  <img width="100%" alt="Ruilin — 写 Web 应用，也写自己的工具" src="assets/header-zh.svg">
 </div>
 
 <div align="center">
   <a href="https://github.com/ruilin6778">
-    <img alt="Rust / TypeScript / Python — 写 Web 应用，也写自己的工具" src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1000&color=4C6EF5&center=true&vCenter=true&width=700&lines=%E5%86%99%20Web%20%E5%BA%94%E7%94%A8%EF%BC%8C%E4%B9%9F%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B7%A5%E5%85%B7;%E5%BF%AB%E3%80%81%E5%B0%8F%E3%80%81%E8%83%BD%E4%B8%80%E5%8F%A3%E6%B0%94%E8%AF%BB%E5%AE%8C;Rust%20%2F%20TypeScript%20%2F%20Python">
+    <img alt="写 Web 应用，也写自己的工具" src="assets/typing-zh.svg">
   </a>
 </div>
 
@@ -68,8 +68,4 @@
 
 ---
 
-<p align="center">
-  <sub>谢谢路过。</sub>
-</p>
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4C1D95,100:1E3A8A&height=120&section=footer">
+<img width="100%" alt="谢谢路过，欢迎来信" src="assets/footer-zh.svg">

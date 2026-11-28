@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Ruilin — 写 Web 应用，也写自己的工具">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E3A8A"/>
+      <stop offset="0.5" stop-color="#4C1D95"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#bg)"/>
+  <path d="M0,164 C180,204 340,116 520,142 C700,170 860,212 1030,186 C1110,173 1160,158 1200,150 L1200,220 L0,220 Z" fill="url(#wave)"/>
+  <path d="M0,182 C200,220 360,138 540,162 C720,188 880,224 1060,198 C1120,189 1165,177 1200,171" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  <text x="600" y="106" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Noto Sans Mono CJK SC','Sarasa Mono SC','Cascadia Mono',Consolas,'Noto Sans CJK SC',monospace" font-size="62" font-weight="700" letter-spacing="8" fill="#F8FAFC">Ruilin</text>
+  <text x="600" y="142" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Noto Sans Mono CJK SC','Sarasa Mono SC','Cascadia Mono',Consolas,'Noto Sans CJK SC',monospace" font-size="17" letter-spacing="3" fill="#C7D2FE" fill-opacity="0.88">写 Web 应用，也写自己的工具</text>
+</svg>
