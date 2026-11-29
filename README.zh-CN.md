@@ -1,10 +1,12 @@
+<!-- 图片走 jsDelivr：相对路径最终会指向 raw.githubusercontent.com，
+     部分网络下访问不到，所以这里用 CDN 绝对地址。 -->
 <div align="center">
-  <img width="100%" alt="Ruilin — 写 Web 应用，也写自己的工具" src="assets/header-zh.svg">
+  <img width="100%" alt="Ruilin — 写 Web 应用，也写自己的工具" src="https://cdn.jsdelivr.net/gh/ruilin6778/ruilin6778@main/assets/header-zh.svg">
 </div>
 
 <div align="center">
   <a href="https://github.com/ruilin6778">
-    <img alt="写 Web 应用，也写自己的工具" src="assets/typing-zh.svg">
+    <img alt="写 Web 应用，也写自己的工具" src="https://cdn.jsdelivr.net/gh/ruilin6778/ruilin6778@main/assets/typing-zh.svg">
   </a>
 </div>
 
@@ -68,4 +70,4 @@
 
 ---
 
-<img width="100%" alt="谢谢路过，欢迎来信" src="assets/footer-zh.svg">
+<img width="100%" alt="谢谢路过，欢迎来信" src="https://cdn.jsdelivr.net/gh/ruilin6778/ruilin6778@main/assets/footer-zh.svg">

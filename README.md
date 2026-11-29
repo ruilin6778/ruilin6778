@@ -1,10 +1,12 @@
+<!-- SVG assets are served from jsDelivr: repo-relative paths resolve to
+     raw.githubusercontent.com, which is unreachable on some networks. -->
 <div align="center">
-  <img width="100%" alt="Ruilin — Rust · TypeScript · Python" src="assets/header-en.svg">
+  <img width="100%" alt="Ruilin — Rust · TypeScript · Python" src="https://cdn.jsdelivr.net/gh/ruilin6778/ruilin6778@main/assets/header-en.svg">
 </div>
 
 <div align="center">
   <a href="https://github.com/ruilin6778">
-    <img alt="Building web apps with Rust, TypeScript and Python" src="assets/typing-en.svg">
+    <img alt="Building web apps with Rust, TypeScript and Python" src="https://cdn.jsdelivr.net/gh/ruilin6778/ruilin6778@main/assets/typing-en.svg">
   </a>
 </div>
 
@@ -68,4 +70,4 @@ The software I aim for is fast, small enough to read end to end, and pleasant to
 
 ---
 
-<img width="100%" alt="thanks for stopping by" src="assets/footer-en.svg">
+<img width="100%" alt="thanks for stopping by" src="https://cdn.jsdelivr.net/gh/ruilin6778/ruilin6778@main/assets/footer-en.svg">
