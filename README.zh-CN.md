@@ -63,6 +63,9 @@
   <a href="https://github.com/ruilin6778">
     <img alt="GitHub：ruilin6778" src="https://img.shields.io/badge/GitHub-ruilin6778-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
+  <a href="https://ruilin6778.github.io/">
+    <img alt="博客：ruilin6778.github.io" src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-ruilin6778.github.io-0EA5E9?style=for-the-badge&logo=rss&logoColor=white">
+  </a>
   <a href="mailto:ruilin6778@163.com">
     <img alt="邮箱：ruilin6778@163.com" src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-ruilin6778%40163.com-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
