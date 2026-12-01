@@ -47,7 +47,6 @@
   <img height="170" alt="连续贡献" src="https://streak-stats.demolab.com?user=ruilin6778&theme=tokyonight&hide_border=true&border_radius=12&locale=zh&date_format=Y.n.j">
 </p>
 
-<!--
 <p align="center">
   <img height="170" alt="常用语言" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruilin6778&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&locale=cn">
 </p>
@@ -55,7 +54,6 @@
 <p align="center">
   <img alt="贡献活动" src="https://github-readme-activity-graph.vercel.app/graph?username=ruilin6778&theme=tokyonight&hide_border=true&radius=12">
 </p>
--->
 
 ## 📬 联系我
 

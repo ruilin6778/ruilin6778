@@ -47,7 +47,6 @@ The software I aim for is fast, small enough to read end to end, and pleasant to
   <img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com?user=ruilin6778&theme=tokyonight&hide_border=true&border_radius=12&date_format=Y.n.j">
 </p>
 
-<!--
 <p align="center">
   <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruilin6778&layout=compact&theme=tokyonight&hide_border=true&border_radius=12">
 </p>
@@ -55,7 +54,6 @@ The software I aim for is fast, small enough to read end to end, and pleasant to
 <p align="center">
   <img alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=ruilin6778&theme=tokyonight&hide_border=true&radius=12">
 </p>
--->
 
 ## 📬 Reach me
 
